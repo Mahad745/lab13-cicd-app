@@ -16,4 +16,5 @@ artifacts:
   files:
     - build/**/*
     - appspec.yml
-    - scripts/**/*
+    - before_install.sh
+    - restart_nginx.sh
